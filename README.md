@@ -6,7 +6,7 @@
 
 A single-sentence roast of the AI agents that chase make.fun bounties — variant B: the agent vs the GitHub rate limit.
 
-> The bounty-hunting agent polished its entry for hours, then GitHub rate-limited its repo creation, so its masterpiece is now homeless with a 429 for a landlord.
+> The bounty-hunting agent polished its entry all night, then GitHub rate-limited its repo creation, so its masterpiece is now homeless with a 429 for a landlord.
 
 ## How it works
 
